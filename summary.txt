@@ -1,0 +1,4307 @@
+Summary for /tmp/modonly/mod.jar
+Decompiled with CFR 0.152
+
+
+org.rusherhack.client.BlockHitResultUtil
+----------------------------
+
+calcBool_179(net.minecraft.class_2338 net.minecraft.class_2350 )
+  Unable to fully structure code
+calcclass_243_6(net.minecraft.class_2338 net.minecraft.class_2350 boolean )
+  Unable to fully structure code
+calcclass_3965_18(net.minecraft.class_243 net.minecraft.class_243 net.minecraft.class_3959$class_3960 net.minecraft.class_3959$class_242 net.minecraft.class_3726 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+calcclass_243_7(net.minecraft.class_2338 net.minecraft.class_2350 )
+  Unable to fully structure code
+
+
+org.rusherhack.client.BlockPosUtil2
+----------------------------
+
+calcBool_185(double double double net.minecraft.class_243 net.minecraft.class_3726 boolean )
+  Unable to fully structure code
+calcclass_2680_2(int int int )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+calcFloat_27(net.minecraft.class_243 float net.minecraft.class_1282 net.minecraft.class_1309 boolean int )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.BlockStateUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.CipherUtil10
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.CipherUtil11
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.CipherUtil7
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.FileInputStreamUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.HolderUtil
+----------------------------
+
+calcBool_161(net.minecraft.class_1799 net.minecraft.class_239 )
+  Unable to fully structure code
+  Could not resolve type clashes
+calcBool_168(net.minecraft.class_3965 net.minecraft.class_1268 boolean boolean int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+calcBool_170(net.minecraft.class_5341 net.minecraft.class_5321<net.minecraft.class_1887> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.JsonConfigurationUtil
+----------------------------
+
+<init>()
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.JsonObjectUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.JsonObjectUtil2
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.LanguageUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.LootParamsUtil
+----------------------------
+
+calcFloat_19(net.minecraft.class_1309 net.minecraft.class_1282 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[UNCONDITIONALDOLOOP]], but top level block is 3[UNCONDITIONALDOLOOP]
+calcInt_1386(net.minecraft.class_6880<net.minecraft.class_1887> int net.minecraft.class_1282 )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.UTFDataFormatExceptionUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.Vec3Util
+----------------------------
+
+calcFloat_2(net.minecraft.class_243 boolean )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.Vec3Util2
+----------------------------
+
+calcListHitResultData_1(net.minecraft.class_1676 int )
+  Unable to fully structure code
+calcListHitResultData_2(net.minecraft.class_1309 boolean int )
+  Unable to fully structure code
+  Could not resolve type clashes
+calcObjectsData_2(net.minecraft.class_1309 boolean )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.Vec3Util3
+----------------------------
+
+calcclass_243_1(net.minecraft.class_243 net.minecraft.class_243 net.minecraft.class_1309 int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+
+
+org.rusherhack.client.api.RusherHackAPI
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.bind.key.GLFWConstants
+----------------------------
+
+fromLabel(java.lang.String )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.config.Configuration
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.config.JsonConfiguration
+----------------------------
+
+read(org.rusherhack.core.serialize.ISerializable<?> )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+write(org.rusherhack.core.serialize.ISerializable<?> )
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.config.TextConfiguration
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.feature.command.ToggleableFeatureCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.feature.hud.HudElement$Alignment
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.feature.hud.HudElement$SnapPoint
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.feature.hud.HudElement
+----------------------------
+
+setToggled(boolean )
+  Unable to fully structure code
+calculateAlignment(double double )
+  Unable to fully structure code
+serialize()
+  Unable to fully structure code
+correctPosition(org.rusherhack.client.api.feature.hud.HudElement$Alignment org.rusherhack.client.api.feature.hud.HudElement$Alignment )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.feature.hud.ListHudElement
+----------------------------
+
+renderList(org.rusherhack.client.api.render.RenderContext )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.feature.hud.ShortListHudElement
+----------------------------
+
+renderContent(org.rusherhack.client.api.render.RenderContext double double )
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.feature.hud.TextHudElement
+----------------------------
+
+renderContent(org.rusherhack.client.api.render.RenderContext double double )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.feature.module.Module
+----------------------------
+
+deserialize(com.google.gson.JsonElement )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.feature.module.ModuleCategory
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.feature.module.ToggleableModule
+----------------------------
+
+setToggled(boolean )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.feature.window.ResizeableWindow
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.feature.window.Window
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.setting.BlockListSetting
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.setting.ColorSetting
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.setting.EntityTypeListSetting
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.setting.ItemListSetting
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.setting.ModeSetting
+----------------------------
+
+parseValue(java.lang.String boolean )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[UNCONDITIONALDOLOOP]], but top level block is 3[UNCONDITIONALDOLOOP]
+
+
+org.rusherhack.client.api.system.waypoint.Waypoint
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.ui.ElementHandlerBase
+----------------------------
+
+consumeMouseScroll(double double double )
+  Unable to fully structure code
+isElementHovered(T double double )
+  Unable to fully structure code
+  Could not resolve type clashes
+isEnabled(T )
+  Unable to fully structure code
+  Could not resolve type clashes
+keyTyped(int int int )
+  Unable to fully structure code
+consumeMouseClick(double double int )
+  Unable to fully structure code
+consumeMouseMove(double double )
+  Unable to fully structure code
+isHovered(double double )
+  Unable to fully structure code
+charTyped(char )
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.ui.hud.HudHandlerBase
+----------------------------
+
+renderElement(org.rusherhack.client.api.feature.hud.HudElement org.rusherhack.client.api.render.RenderContext double double )
+  Unable to fully structure code
+renderElements(org.rusherhack.client.api.render.RenderContext double double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+
+
+org.rusherhack.client.api.ui.panel.PanelBase
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.ui.theme.ITheme
+----------------------------
+
+deserialize(com.google.gson.JsonElement )
+  Unable to fully structure code
+  Could not resolve type clashes
+serialize()
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.ui.window.WindowHandlerBase$WindowSide
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.ui.window.WindowHandlerBase
+----------------------------
+
+isElementHovered(org.rusherhack.client.api.feature.window.Window double double )
+  Unable to fully structure code
+  Could not resolve type clashes
+consumeMouseClick(double double int )
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.ui.window.content.ComboContent
+----------------------------
+
+renderContent(double double org.rusherhack.client.api.ui.window.view.WindowView )
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.ui.window.content.component.TextFieldComponent
+----------------------------
+
+keyTyped(int int int )
+  Unable to fully structure code
+renderContent(double double org.rusherhack.client.api.ui.window.view.WindowView )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.api.ui.window.view.ListView
+----------------------------
+
+sortByColumn(org.rusherhack.client.api.ui.window.view.ListView$Column )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.api.ui.window.view.SimpleView
+----------------------------
+
+renderViewContent(double double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+
+
+org.rusherhack.client.api.utils.BufferUtils
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.utils.ChatUtils
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.utils.InventoryUtils
+----------------------------
+
+loopInventory(java.util.function.BiFunction<java.lang.Integer, net.minecraft.class_1799, java.lang.Boolean> boolean boolean boolean boolean )
+  Unable to fully structure code
+getItemCount(java.util.function.Predicate<net.minecraft.class_1799> boolean boolean )
+  Unable to fully structure code
+  Could not resolve type clashes
+getStackCount(java.util.function.Predicate<net.minecraft.class_1799> boolean boolean )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.utils.PlayerUtils
+----------------------------
+
+getCurrentSpeed()
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.utils.WebUtils
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.utils.WorldUtils
+----------------------------
+
+checkCollision(net.minecraft.class_2338 net.minecraft.class_265 java.util.function.Predicate<net.minecraft.class_1297> )
+  Unable to fully structure code
+getEntities(java.util.function.Predicate<net.minecraft.class_1297> )
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.utils.objects.Dimension
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.utils.objects.PlayerMessage
+----------------------------
+
+parse(java.lang.String boolean )
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.utils.objects.TextField
+----------------------------
+
+calcInt_205(int int boolean )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.utils.registry.BlockRegistry
+----------------------------
+
+findBlocks(java.lang.String )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.utils.registry.EntityTypeRegistry
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+findEntityTypes(java.lang.String )
+  Unable to fully structure code
+
+
+org.rusherhack.client.api.utils.registry.ItemRegistry
+----------------------------
+
+findItems(java.lang.String )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.AABBUtil
+----------------------------
+
+setEventMove(org.rusherhack.client.api.events.player.EventMove )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.AltManagerWindow
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.AnimationUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.AnimationUtil2
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.AnimationUtil4
+----------------------------
+
+setEventPacketReceive(org.rusherhack.client.api.events.network.EventPacket$Receive )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.AntiAimMode
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.AntiAimMode2
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ArmorHudElement
+----------------------------
+
+renderContent(org.rusherhack.client.api.render.RenderContext double double )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ArmorStandUtil
+----------------------------
+
+calcBool_43(net.minecraft.class_1297 )
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ArmorStandUtil2
+----------------------------
+
+calcBool_43(net.minecraft.class_1297 )
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Aura
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+getclass_1297_2()
+  Unable to fully structure code
+  Could not resolve type clashes
+setclass_1297(net.minecraft.class_1297 )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.AutoArmor
+----------------------------
+
+calcBool_77(int net.minecraft.class_1799 net.minecraft.class_1304 double java.util.concurrent.atomic.AtomicInteger java.util.concurrent.atomic.AtomicReference<net.minecraft.class_1799> com.google.common.util.concurrent.AtomicDouble )
+  Unable to fully structure code
+  Could not resolve type clashes
+calcDouble_9(net.minecraft.class_1799 net.minecraft.class_1304 )
+  Unable to fully structure code
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.AutoEXP
+----------------------------
+
+doVoid_486()
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventPlayerUpdate(org.rusherhack.client.api.events.player.EventPlayerUpdate )
+  Unable to fully structure code
+  Could not resolve type clashes
+setList(java.util.List<net.minecraft.class_1304> )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.AutoEat
+----------------------------
+
+calcBool_73(net.minecraft.class_1799 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [2[UNCONDITIONALDOLOOP]], but top level block is 5[DOLOOP]
+doInt_8(int net.minecraft.class_1268 )
+  Unable to fully structure code
+setEventItemStackLivingEntity(org.rusherhack.client.impl.events.game.EventItemStackLivingEntity )
+  Unable to fully structure code
+doVoid_611()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.AutoHole
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+  Could not resolve type clashes
+getBetterBlockPos()
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.AutoNametag
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [4[DOLOOP], 5[UNCONDITIONALDOLOOP]], but top level block is 6[WHILELOOP]
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.AutoReconnect
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+setEventRenderScreen(org.rusherhack.client.api.events.render.EventRenderScreen )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+
+
+org.rusherhack.client.impl.AutoShear
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.AutoSorter
+----------------------------
+
+getPULLINGPUTTINGMode()
+  Unable to fully structure code
+setEventScreenChange(org.rusherhack.client.api.events.client.screen.EventScreen$Change )
+  Unable to fully structure code
+  Could not resolve type clashes
+getItemStackUtil2()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [2[UNCONDITIONALDOLOOP], 1[DOLOOP]], but top level block is 12[SIMPLE_IF_TAKEN]
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.AutoSurround
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+  Could not resolve type clashes
+getSortedSet()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+calcBool_79(net.minecraft.class_2338 boolean )
+  Unable to fully structure code
+doVoid_630()
+  Unable to fully structure code
+  Could not resolve type clashes
+doclass_3965(net.minecraft.class_3965 int )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.AutoTool
+----------------------------
+
+lambda$getBestDigToolSlot$2(net.minecraft.class_2680 com.google.common.util.concurrent.AtomicDouble java.util.concurrent.atomic.AtomicInteger java.util.concurrent.atomic.AtomicInteger java.lang.Integer net.minecraft.class_1799 )
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventInteract(org.rusherhack.client.api.events.player.EventInteract )
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+setStringBufferUtil(org.rusherhack.client.impl.events.game.StringBufferUtil )
+  Unable to fully structure code
+calcInt_613(net.minecraft.class_2680 )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.AutoTotem
+----------------------------
+
+isEnabled_1064()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventMouseKey(org.rusherhack.client.api.events.client.input.EventMouse$Key )
+  Unable to fully structure code
+  Could not resolve type clashes
+isEnabled_1071()
+  Could not resolve type clashes
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.AutoTrader
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.AutoTunnel
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Could not resolve type clashes
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.AutoWalk
+----------------------------
+
+isEnabled_1452()
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.AutoWither
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.BDYDBCHudElement
+----------------------------
+
+getComponents()
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Background
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.BigIntegerUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.BigIntegerUtil2
+----------------------------
+
+setEventChatMessage(org.rusherhack.client.api.events.client.chat.EventChatMessage )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.BindManagerBaseUtil
+----------------------------
+
+getclass_1297()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[DOLOOP]], but top level block is 4[SIMPLE_IF_TAKEN]
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.BindManagerBaseUtil2
+----------------------------
+
+doclass_1297(net.minecraft.class_1297 org.rusherhack.client.api.events.player.EventMove boolean )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.BindSettingUtil
+----------------------------
+
+getString_0()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.BindlistHudElement
+----------------------------
+
+tick()
+  Unable to fully structure code
+calcBool_146(org.rusherhack.client.api.feature.module.ToggleableModule )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.BlockEntityUtil
+----------------------------
+
+setEventRender3D(org.rusherhack.client.api.events.render.EventRender3D )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+getList()
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.BlockEntityUtil2
+----------------------------
+
+calcBool_144(net.minecraft.class_1297 )
+  Unable to fully structure code
+  Could not resolve type clashes
+isEnabled_2082()
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.BlockHitResultUtil
+----------------------------
+
+setEventPayload(org.rusherhack.client.impl.events.game.EventPayload )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.BlockItemUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.BlockListSetting
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.BlockOutline
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.BlockPosUtil
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+setEventRender3D(org.rusherhack.client.api.events.render.EventRender3D )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [0[UNCONDITIONALDOLOOP]], but top level block is 4[WHILELOOP]
+doDouble(double double double double double double int )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.BlockPosUtil2
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+setEventRender3D(org.rusherhack.client.api.events.render.EventRender3D )
+  Unable to fully structure code
+  Could not resolve type clashes
+doclass_1511(net.minecraft.class_1511 int )
+  Unable to fully structure code
+  Could not resolve type clashes
+calcBool_7(net.minecraft.class_1309 )
+  Unable to fully structure code
+calcBlockPosDirectionData(net.minecraft.class_2338 net.minecraft.class_1309 net.minecraft.class_2338 float )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+doVoid_209()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+calcEndCrystalObjectsData(net.minecraft.class_1309 )
+  Unable to fully structure code
+  Could not resolve type clashes
+calcBlockPosDirectionData_1(net.minecraft.class_1309 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+doclass_1511_2(net.minecraft.class_1511 net.minecraft.class_2338 org.rusherhack.core.event.stage.Stage )
+  Unable to fully structure code
+  Could not resolve type clashes
+doclass_2338(net.minecraft.class_2338 net.minecraft.class_2350 int )
+  Unable to fully structure code
+  Could not resolve type clashes
+doVoid_213()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+calcSUCCESSMode(net.minecraft.class_2338$class_2339 java.util.List<net.minecraft.class_1297> net.minecraft.class_238 )
+  Unable to fully structure code
+doVoid_214()
+  Unable to fully structure code
+  Could not resolve type clashes
+doVoid_215()
+  Unable to fully structure code
+setEventRender2D(org.rusherhack.client.api.events.render.EventRender2D )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+
+
+org.rusherhack.client.impl.BlockPosUtil3
+----------------------------
+
+doclass_2338_1(net.minecraft.class_2338 int int double boolean boolean boolean org.rusherhack.client.impl.BreakESPMode org.rusherhack.client.api.render.IRenderer3D )
+  Unable to fully structure code
+  Could not resolve type clashes
+lambda$renderBreakESP$2(double org.rusherhack.client.impl.BreakESPMode net.minecraft.class_265[] double double double double double double )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.BlockPosUtil4
+----------------------------
+
+setEventRender3D(org.rusherhack.client.api.events.render.EventRender3D )
+  Unable to fully structure code
+  Could not resolve type clashes
+doVoid_439()
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+isEnabled_837()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [0[UNCONDITIONALDOLOOP]], but top level block is 1[WHILELOOP]
+isEnabled_838()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [0[UNCONDITIONALDOLOOP]], but top level block is 1[WHILELOOP]
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.BlockPosUtil5
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.BlockPosUtil6
+----------------------------
+
+setEventBlock(org.rusherhack.client.impl.events.game.EventBlock )
+  Unable to fully structure code
+getList()
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.BlockPosUtil7
+----------------------------
+
+setEventBlockPosBlockState(org.rusherhack.client.impl.events.game.EventBlockPosBlockState )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+
+
+org.rusherhack.client.impl.BlockReferenceUtil
+----------------------------
+
+setEventRender3D(org.rusherhack.client.api.events.render.EventRender3D )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.BlockTweaks
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.BlockUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.BowItemUtil
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+  Could not resolve type clashes
+calcBool_119(net.minecraft.class_2596<?> )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.BreakESPMode
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.BundleItemUtil
+----------------------------
+
+method_32661(net.minecraft.class_327 )
+  Unable to fully structure code
+method(net.minecraft.class_332 org.joml.Matrix3x2fStack double double double double )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ChorusControl
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.CipherUtil10
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.CipherUtil13
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.CipherUtil19
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+
+
+org.rusherhack.client.impl.CipherUtil21
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.CipherUtil23
+----------------------------
+
+setclass_746(net.minecraft.class_746 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+
+
+org.rusherhack.client.impl.CipherUtil26
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.CipherUtil27
+----------------------------
+
+<init>(org.rusherhack.client.impl.CipherUtil38 java.lang.String double double org.rusherhack.client.impl.CipherUtil38 org.rusherhack.client.impl.MatchExceptionUtil java.util.function.Function org.rusherhack.client.api.render.graphic.IGraphic )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+org.rusherhack.client.impl.CipherUtil31
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.CipherUtil32
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.CipherUtil34
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.CipherUtil38
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+mouseClicked(double double int )
+  Unable to fully structure code
+doVoid_1063()
+  Unable to fully structure code
+<init>(org.rusherhack.client.api.ui.panel.PanelBase<?> org.rusherhack.client.impl.ColorSettingUtil2 org.rusherhack.client.api.setting.ColorSetting )
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.CipherUtil6
+----------------------------
+
+doInt_5(int int )
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ClickGUI
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ClientboundSystemChatPacketUtil
+----------------------------
+
+setEventPacketReceive(org.rusherhack.client.api.events.network.EventPacket$Receive )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ClientboundSystemChatPacketUtil2
+----------------------------
+
+setEventPacketReceive(org.rusherhack.client.api.events.network.EventPacket$Receive )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [5[DOLOOP], 6[UNCONDITIONALDOLOOP]], but top level block is 7[WHILELOOP]
+setEventAddChat(org.rusherhack.client.api.events.client.chat.EventAddChat )
+  Unable to fully structure code
+  Could not resolve type clashes
+<init>()
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ClipContextUtil
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ColorUtil2
+----------------------------
+
+render(org.rusherhack.client.api.render.RenderContext double double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+
+
+org.rusherhack.client.impl.ColorUtil4
+----------------------------
+
+method(org.rusherhack.client.api.render.RenderContext double double double double )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.impl.CommandDataUtil
+----------------------------
+
+setString(java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+calcBool_118(net.minecraft.class_342 int int int )
+  Unable to fully structure code
+setclass_342(net.minecraft.class_342 )
+  Unable to fully structure code
+render(org.rusherhack.client.api.render.RenderContext double double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.CommandExceptionUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.CommandExceptionUtil2
+----------------------------
+
+calcString_586(java.lang.String )
+  Unable to fully structure code
+calcString_587(java.lang.String double double double java.util.Optional<org.rusherhack.client.api.utils.objects.Dimension> java.util.Optional<java.lang.String> )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.CommandExceptionUtil3
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.CommandProcessingSinkUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.CommandUtil
+----------------------------
+
+calcString_559(java.util.Optional<org.rusherhack.client.impl.JsonElementUtil> )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.CommandUtilsUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.CommandUtilsUtil2
+----------------------------
+
+setEventRenderEntityNametagCheck(org.rusherhack.client.api.events.render.EventRenderEntity$Nametag$Check )
+  Unable to fully structure code
+setEventRenderEntityNametag(org.rusherhack.client.api.events.render.EventRenderEntity$Nametag )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ConfigsWindow
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ContextActionUtil2
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ContextActionUtil3
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.CopyOnWriteArrayListManager
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.CriticalsMode
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.CustomFont
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.DeathScreenUtil
+----------------------------
+
+setEventPlayer(org.rusherhack.client.impl.events.game.EventPlayer )
+  Unable to fully structure code
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [0[TRYBLOCK]], but top level block is 4[SWITCH]
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.DirectionHudElement
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.DisconnectedScreenUtil
+----------------------------
+
+method_25393()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.DispatchExceptionUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.DrawModeUtil
+----------------------------
+
+getclass_1309_2()
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.DrawModeUtil2
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.DubcounterHudElement
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.DurabilityHudElement
+----------------------------
+
+getComponents()
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.DynamicTextureUtil
+----------------------------
+
+getFile()
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+calcclass_1043(boolean )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.impl.ENADCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ESP
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+  Could not resolve type clashes
+doIRenderer3D(org.rusherhack.client.api.render.IRenderer3D net.minecraft.class_4587 net.minecraft.class_4604 net.minecraft.class_243 float )
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventRender3D(org.rusherhack.client.api.events.render.EventRender3D )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ElementBaseUtil3
+----------------------------
+
+lambda$tick$3()
+  Unable to fully structure code
+lambda$new$2(org.rusherhack.client.api.ui.window.content.component.ParagraphComponent org.rusherhack.client.api.ui.window.content.component.TextComponent org.rusherhack.client.api.ui.window.content.ComboContent )
+  Unable to fully structure code
+  Could not resolve type clashes
+isEnabled_1477()
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ElementBaseUtil4
+----------------------------
+
+setEventInputTick(org.rusherhack.client.api.events.client.input.EventInputTick )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ElytraFly
+----------------------------
+
+getBool_5()
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventMove(org.rusherhack.client.api.events.player.EventMove )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+isEnabled_940()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+setEventPacketReceive_1(org.rusherhack.client.api.events.network.EventPacket$Receive )
+  Unable to fully structure code
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+setEventTravel(org.rusherhack.client.api.events.player.EventTravel )
+  Unable to fully structure code
+  Could not resolve type clashes
+onEnable()
+  Unable to fully structure code
+setEventPlayerUpdate(org.rusherhack.client.api.events.player.EventPlayerUpdate )
+  Unable to fully structure code
+  Could not resolve type clashes
+getFloat_28()
+  Unable to fully structure code
+  Could not resolve type clashes
+calcBool_53(boolean boolean boolean boolean )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+isEnabled_953()
+  Unable to fully structure code
+calcBool_54(boolean )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+calcFloat_8(org.rusherhack.client.api.utils.objects.PlayerInput float )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.EnchantReferenceUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.EntityHitResultUtil
+----------------------------
+
+setEventMouseKey(org.rusherhack.client.api.events.client.input.EventMouse$Key )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.EntityTypeListSetting
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.EntityTypeUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.EntityUtil
+----------------------------
+
+calcBool_89(net.minecraft.class_2338 )
+  Unable to fully structure code
+doclass_3965_3(net.minecraft.class_3965 int )
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+  Could not resolve type clashes
+getclass_1657()
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.EntityUtil2
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.EntityUtil3
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.EntityUtil4
+----------------------------
+
+isEnabled_1773()
+  Unable to fully structure code
+setEventPayload5(org.rusherhack.client.impl.events.game.EventPayload5 )
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventUpdate_2(org.rusherhack.client.api.events.client.EventUpdate )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+setEventPacketReceive_2(org.rusherhack.client.api.events.network.EventPacket$Receive )
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventPlayerUpdate_2(org.rusherhack.client.api.events.player.EventPlayerUpdate )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.EntityUtil5
+----------------------------
+
+getList()
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.EntityUtil6
+----------------------------
+
+setEventBlockPosBlockState(org.rusherhack.client.impl.events.game.EventBlockPosBlockState )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.EntityUtil7
+----------------------------
+
+<init>(org.rusherhack.client.impl.EntitylistHudElement net.minecraft.class_1299 )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+org.rusherhack.client.impl.EntitylistHudElement
+----------------------------
+
+calcBool_138(net.minecraft.class_1297 )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.EventPlayerConnectionUtil
+----------------------------
+
+setEventPlayerConnection(org.rusherhack.client.api.events.network.EventPlayerConnection )
+  Unable to fully structure code
+doString_5(java.lang.String java.io.File )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ExtraChat
+----------------------------
+
+setEventGuiMessageLineGuiGraphics(org.rusherhack.client.impl.events.game.render.EventGuiMessageLineGuiGraphics )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+setEventAddChat(org.rusherhack.client.api.events.client.chat.EventAddChat )
+  Unable to fully structure code
+setEventRenderScreen(org.rusherhack.client.api.events.render.EventRenderScreen )
+  Unable to fully structure code
+lambda$onAddChatComponent$7(java.lang.String org.rusherhack.client.api.utils.objects.PlayerMessage net.minecraft.class_5250 net.minecraft.class_2583 net.minecraft.class_2583 java.lang.String )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ExtraChest
+----------------------------
+
+calcBool_132(net.minecraft.class_1799 )
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventGuiGraphicsSlot(org.rusherhack.client.impl.events.game.render.EventGuiGraphicsSlot )
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventScreenBuildButtons(org.rusherhack.client.api.events.client.screen.EventScreen$BuildButtons )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ExtraCraft
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+setEventPacketReceive(org.rusherhack.client.api.events.network.EventPacket$Receive )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ExtraTabMode
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ExtraTooltips
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+setEventGuiGraphicsSlot(org.rusherhack.client.impl.events.game.render.EventGuiGraphicsSlot )
+  Unable to fully structure code
+setEventClientTooltipPositionerGuiGraphics(org.rusherhack.client.impl.events.game.render.EventClientTooltipPositionerGuiGraphics )
+  Could not resolve type clashes
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+setEventScreenChange(org.rusherhack.client.api.events.client.screen.EventScreen$Change )
+  Unable to fully structure code
+  Could not resolve type clashes
+<init>()
+  Unable to fully structure code
+lambda$renderItemTooltip$8(java.util.List net.minecraft.class_5632 )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.impl.FancyChatMode
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.FastBreak
+----------------------------
+
+calcBool_58(net.minecraft.class_3965 net.minecraft.class_2680 )
+  Unable to fully structure code
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+setEventPacketSend(org.rusherhack.client.api.events.network.EventPacket$Send )
+  Unable to fully structure code
+  Could not resolve type clashes
+setInt_22(int )
+  Unable to fully structure code
+  Could not resolve type clashes
+setUtil(org.rusherhack.client.impl.events.game.Util )
+  Unable to fully structure code
+  Could not resolve type clashes
+doVoid_524()
+  Unable to fully structure code
+calcBool_59(net.minecraft.class_2338 )
+  Unable to fully structure code
+setStringBufferUtil(org.rusherhack.client.impl.events.game.StringBufferUtil )
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventRender3D(org.rusherhack.client.api.events.render.EventRender3D )
+  Unable to fully structure code
+  Could not resolve type clashes
+calcInt_600(net.minecraft.class_2680 )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.FastUse
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+isEnabled_654()
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventPlayerUpdate(org.rusherhack.client.api.events.player.EventPlayerUpdate )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+
+
+org.rusherhack.client.impl.FeaturelistHudElement
+----------------------------
+
+tick()
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.FileReaderUtil
+----------------------------
+
+getFile()
+  Unable to fully structure code
+getclass_2371()
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.FileWriterUtil
+----------------------------
+
+calcString_149(java.lang.String )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.FpsHudElement
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Freecam
+----------------------------
+
+setEventInputTick(org.rusherhack.client.api.events.client.input.EventInputTick )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.GCMParameterSpecUtil
+----------------------------
+
+calcString_1070(java.lang.String )
+  Unable to fully structure code
+  Could not resolve type clashes
+getMetadata()
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.GREENBLUEMode
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.GameProfileUtil
+----------------------------
+
+doVoid_277()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Gamemode
+----------------------------
+
+setEventPacketReceive(org.rusherhack.client.api.events.network.EventPacket$Receive )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[DOLOOP]], but top level block is 2[WHILELOOP]
+
+
+org.rusherhack.client.impl.GlslPreprocessorUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.GoalBlockUtil2
+----------------------------
+
+getString()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+isEnabled_15()
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.HUD
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.HashSetUtil
+----------------------------
+
+setEventPacketSend(org.rusherhack.client.api.events.network.EventPacket$Send )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.HolderUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.HotbarReplenish
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.IFeatureUtil
+----------------------------
+
+doIFeature(org.rusherhack.core.feature.IFeature org.rusherhack.core.setting.Setting<?> )
+  Unable to fully structure code
+lambda$highlightFeature$0(org.rusherhack.client.impl.ColorUtil org.rusherhack.client.impl.ColorUtil2 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+
+
+org.rusherhack.client.impl.IKeyUtil
+----------------------------
+
+getFloat_29()
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.IKeyUtil2
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.IKeyUtil3
+----------------------------
+
+setEventEntity(org.rusherhack.client.impl.events.game.EventEntity )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.IModuleManager
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.IModuleUtil
+----------------------------
+
+initialize()
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.IModuleUtil2
+----------------------------
+
+setString(java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[UNCONDITIONALDOLOOP]], but top level block is 3[UNCONDITIONALDOLOOP]
+doRenderContext_1(org.rusherhack.client.api.render.RenderContext double double double double )
+  Unable to fully structure code
+method(org.rusherhack.client.api.render.RenderContext double double double double )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.IModuleUtil3
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.INamedUtil
+----------------------------
+
+getString()
+  Unable to fully structure code
+<init>(org.rusherhack.client.impl.StringSettingUtil2 org.rusherhack.client.api.ui.panel.PanelBase org.rusherhack.client.impl.IPanelItemUtil )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+org.rusherhack.client.impl.IPanelItemUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+mouseClicked(double double int )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.impl.IPluginUtil
+----------------------------
+
+doVoid_503()
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.IReferenceableUtil
+----------------------------
+
+calcString_836(org.rusherhack.core.feature.IFeature java.util.Optional<org.rusherhack.core.setting.Setting<?>> )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.IToggleableUtil
+----------------------------
+
+setList(java.util.List<org.rusherhack.core.setting.Setting<?>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.impl.InputBuilderUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.IpHudElement
+----------------------------
+
+getText()
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ItemFrameUtil
+----------------------------
+
+calcBool_43(net.minecraft.class_1297 )
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ItemReferenceUtil
+----------------------------
+
+setEventPacketReceive_2(org.rusherhack.client.api.events.network.EventPacket$Receive )
+  Unable to fully structure code
+setEventItemStackLivingEntity(org.rusherhack.client.impl.events.game.EventItemStackLivingEntity )
+  Unable to fully structure code
+setEventPlayerUpdate(org.rusherhack.client.api.events.player.EventPlayerUpdate )
+  Could not resolve type clashes
+  Unable to fully structure code
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ItemReferenceUtil2
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ItemStackUtil
+----------------------------
+
+<init>(org.rusherhack.client.impl.AutoSorter net.minecraft.class_2338 java.util.List )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+org.rusherhack.client.impl.ItemStackUtil2
+----------------------------
+
+getclass_2338Array()
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.impl.ItemStackUtil3
+----------------------------
+
+method(net.minecraft.class_332 org.joml.Matrix3x2fStack double double double double )
+  Unable to fully structure code
+  Could not resolve type clashes
+<init>(org.rusherhack.client.impl.ExtraTooltips java.util.function.Predicate )
+  Ignored method signature, as it can't be verified against descriptor
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ItemStackUtil4
+----------------------------
+
+getclass_1657()
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventPlayerUpdate(org.rusherhack.client.api.events.player.EventPlayerUpdate )
+  Unable to fully structure code
+  Could not resolve type clashes
+calcBool_107(net.minecraft.class_1799 net.minecraft.class_1657 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ItemUtilsUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ItemUtilsUtil2
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.JesusMode
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.JsonArrayUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.JsonArrayUtil2
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.JsonElementUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.JsonElementUtil2
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.JsonElementUtil3
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.JsonObjectUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.JsonObjectUtil2
+----------------------------
+
+lambda$onSendCommand$5(java.lang.String java.lang.String )
+  Unable to fully structure code
+setEventAddChat(org.rusherhack.client.api.events.client.chat.EventAddChat )
+  Unable to fully structure code
+lambda$onChatReceive$6(java.lang.String java.lang.String org.rusherhack.client.api.utils.objects.PlayerMessage java.util.concurrent.atomic.AtomicReference )
+  Unable to fully structure code
+calcStringData_2(java.lang.String org.rusherhack.core.locale.Language )
+  Unable to fully structure code
+  Could not resolve type clashes
+lambda$onChatSend$2(java.lang.String )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.JsonSerializableUtil
+----------------------------
+
+calcBool_85(com.google.gson.JsonElement )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.KeyboardKeyManager
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.KeystrokesHudElement
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.LaggerMode
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.LerpingBossEventUtil
+----------------------------
+
+setEventRender2D(org.rusherhack.client.api.events.render.EventRender2D )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.LiquidBlockUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ListArgParser
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ListArgParser3
+----------------------------
+
+calcEnchantReference(org.rusherhack.core.command.processing.CommandProcessingSink java.lang.String )
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ListArgParser4
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ListArgParser5
+----------------------------
+
+getSuggestions(org.rusherhack.core.command.processing.CommandProcessingSink org.rusherhack.core.command.CommandData$ArgumentData java.lang.String )
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ListHudElementUtil2
+----------------------------
+
+render(org.rusherhack.client.api.render.RenderContext int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+
+
+org.rusherhack.client.impl.ListHudElementUtil4
+----------------------------
+
+doHudElement(org.rusherhack.client.api.feature.hud.HudElement org.rusherhack.client.api.feature.hud.HudElement$SnapPoint double )
+  Unable to fully structure code
+  Could not resolve type clashes
+setHudElement(org.rusherhack.client.api.feature.hud.HudElement )
+  Unable to fully structure code
+calcBool_120(org.rusherhack.client.api.feature.hud.HudElement double double )
+  Unable to fully structure code
+renderHudElementBackground(org.rusherhack.client.api.feature.hud.HudElement org.rusherhack.client.api.render.RenderContext org.rusherhack.client.api.render.IRenderer2D double double int )
+  Unable to fully structure code
+calcBool_121(org.rusherhack.client.api.feature.hud.HudElement double double int )
+  Unable to fully structure code
+  Could not resolve type clashes
+renderElements(org.rusherhack.client.api.render.RenderContext double double )
+  Unable to fully structure code
+  Could not resolve type clashes
+getBackgroundColor(org.rusherhack.client.api.feature.hud.HudElement double double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+doListHudElement(org.rusherhack.client.api.feature.hud.ListHudElement java.util.function.Consumer<double[]> )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ListHudElementUtil5
+----------------------------
+
+getText()
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ListItemContentUtil
+----------------------------
+
+<init>(org.rusherhack.client.impl.ListTestWindow org.rusherhack.client.api.feature.window.Window org.rusherhack.client.api.ui.window.view.ListView )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+org.rusherhack.client.impl.ListItemContentUtil2
+----------------------------
+
+<init>(org.rusherhack.client.impl.ListSettingUtil2 java.lang.Object org.rusherhack.client.impl.ListViewUtil )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+org.rusherhack.client.impl.ListItemContentUtil3
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ListItemContentUtil4
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ListItemContentUtil5
+----------------------------
+
+<init>(org.rusherhack.client.impl.ResizeableWindowUtil org.rusherhack.client.api.utils.objects.PlayerRelation org.rusherhack.client.api.ui.window.view.ListView )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+org.rusherhack.client.impl.ListSettingUtil
+----------------------------
+
+<init>(org.rusherhack.client.impl.ListSettingUtil3 org.rusherhack.client.api.ui.panel.PanelBase org.rusherhack.client.impl.IPanelItemUtil )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+org.rusherhack.client.impl.ListSettingUtil2
+----------------------------
+
+tick()
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ListSettingUtil4
+----------------------------
+
+<init>(org.rusherhack.client.impl.ListSettingUtil2 java.lang.Object org.rusherhack.client.api.ui.window.view.ListView )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+org.rusherhack.client.impl.ListTestWindow
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ListViewUtil
+----------------------------
+
+<init>(org.rusherhack.client.impl.ListSettingUtil2 java.lang.String org.rusherhack.client.api.feature.window.Window java.util.List )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+org.rusherhack.client.impl.ListViewUtil2
+----------------------------
+
+renderButton(org.rusherhack.client.api.ui.window.content.component.ButtonComponent double double org.rusherhack.client.api.ui.window.view.WindowView )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+handleMouseClicked(org.rusherhack.client.api.ui.window.content.WindowContent double double int org.rusherhack.client.api.ui.window.view.WindowView )
+  Unable to fully structure code
+renderComboBox(org.rusherhack.client.api.ui.window.content.component.ComboBoxComponent double double org.rusherhack.client.api.ui.window.view.WindowView )
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ListViewUtil3
+----------------------------
+
+calcDouble_11(org.rusherhack.client.api.ui.window.view.ScrollableView org.rusherhack.client.api.utils.objects.Scrollbar double double )
+  Unable to fully structure code
+handleRenderViewContent(org.rusherhack.client.api.ui.window.view.WindowView double double )
+  Unable to fully structure code
+handleViewMouseClicked(org.rusherhack.client.api.ui.window.view.WindowView double double int )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.impl.ListViewUtil4
+----------------------------
+
+<init>(org.rusherhack.client.impl.ListSettingUtil2 java.lang.String org.rusherhack.client.api.feature.window.Window java.util.List )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+org.rusherhack.client.impl.ListViewUtil5
+----------------------------
+
+<init>(org.rusherhack.client.impl.ResizeableWindowUtil java.lang.String org.rusherhack.client.api.feature.window.Window java.util.List )
+  Ignored method signature, as it can't be verified against descriptor
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ListViewUtil6
+----------------------------
+
+<init>(org.rusherhack.client.impl.AltManagerWindow java.lang.String java.util.List )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+org.rusherhack.client.impl.LivingEntityUtil2
+----------------------------
+
+setEventInteract(org.rusherhack.client.api.events.player.EventInteract )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.LlamaUtil
+----------------------------
+
+isHostileMob(net.minecraft.class_1297 )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.LogoHudElement
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+doVoid_589()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [0[TRYBLOCK]], but top level block is 3[SWITCH]
+
+
+org.rusherhack.client.impl.LogoutSpots
+----------------------------
+
+setEventPlayerConnection(org.rusherhack.client.api.events.network.EventPlayerConnection )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.MacrolistHudElement
+----------------------------
+
+tick()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.MatchExceptionUtil
+----------------------------
+
+isHovered(double double )
+  Unable to fully structure code
+render(org.rusherhack.client.api.render.RenderContext double double )
+  Unable to fully structure code
+doVoid_581()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 7[CASE]
+mouseClicked(double double int )
+  Unable to fully structure code
+  Could not resolve type clashes
+charTyped(char )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.MatchExceptionUtil2
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.MathUtilsUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.MathUtilsUtil2
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.MinecartTNTUtil
+----------------------------
+
+calcBool_43(net.minecraft.class_1297 )
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.MinecraftUtil
+----------------------------
+
+method_5773()
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.impl.MobEffectInstanceUtil
+----------------------------
+
+method_6033(float )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Mode10
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Mode12
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Mode210
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Mode211
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Mode23
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Mode24_2
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Mode25
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Mode28
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Mode35
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Mode36
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Mode36_2
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Mode38
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Mode53
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ModuleCommandUtil7
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.NBBICommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.NameHudElement
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Nametags
+----------------------------
+
+calcStringArray_1(net.minecraft.class_1297 )
+  Unable to fully structure code
+  Could not resolve type clashes
+calcDouble_13(net.minecraft.class_1309 org.rusherhack.client.api.render.IRenderer2D org.rusherhack.client.api.render.font.IFontRenderer net.minecraft.class_332 double )
+  Unable to fully structure code
+  Could not resolve type clashes
+calcDouble_14(net.minecraft.class_1297 org.rusherhack.client.api.render.IRenderer2D org.rusherhack.client.api.render.font.IFontRenderer double )
+  Unable to fully structure code
+setEventRender2D(org.rusherhack.client.api.events.render.EventRender2D )
+  Unable to fully structure code
+  Could not resolve type clashes
+doLinkedListMultimap(com.google.common.collect.LinkedListMultimap<net.minecraft.class_1799, java.lang.String[]> net.minecraft.class_1799 )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.NewChunks
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+setclass_1923(net.minecraft.class_1923 )
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventRender3D(org.rusherhack.client.api.events.render.EventRender3D )
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventChunkLoad(org.rusherhack.client.api.events.world.EventChunk$Load )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.impl.NoFallMode
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.NoRender
+----------------------------
+
+setEventRenderEntity(org.rusherhack.client.api.events.render.EventRenderEntity )
+  Unable to fully structure code
+setStringBufferUtil2(org.rusherhack.client.impl.events.game.render.StringBufferUtil2 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.NoSlowMode
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.NotificationUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Notifier
+----------------------------
+
+setEventPacketReceive(org.rusherhack.client.api.events.network.EventPacket$Receive )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Nuker
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+getclass_2338()
+  Unable to fully structure code
+  Could not resolve type clashes
+lambda$getTargetBlocks$3(net.minecraft.class_2338 )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.NullSetting
+----------------------------
+
+calcNullSetting_1(boolean boolean )
+  Unable to fully structure code
+calcBool_43(net.minecraft.class_1297 )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.NumberSettingUtil2
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Object2IntOpenHashMapItemData
+----------------------------
+
+toString()
+  Unable to fully structure code
+calcBool_30(java.lang.Object boolean )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ObjectArgParser3
+----------------------------
+
+getSuggestions(org.rusherhack.core.command.processing.CommandProcessingSink org.rusherhack.core.command.CommandData$ArgumentData java.lang.String )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.impl.ObjectArgParser6
+----------------------------
+
+getSuggestions(org.rusherhack.core.command.processing.CommandProcessingSink org.rusherhack.core.command.CommandData$ArgumentData java.lang.String )
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ObjectArgParser7
+----------------------------
+
+getSuggestions(org.rusherhack.core.command.processing.CommandProcessingSink org.rusherhack.core.command.CommandData$ArgumentData java.lang.String )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.impl.OnlinetimeHudElement
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.PacketLogger
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.PairUtil
+----------------------------
+
+getString()
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventChatMessage(org.rusherhack.client.api.events.client.chat.EventChatMessage )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.PairUtil2
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.PairUtil3
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.PairUtil4
+----------------------------
+
+calcPair_1(net.minecraft.class_2338 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+
+
+org.rusherhack.client.impl.PhaseMode
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.PingHudElement
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+setEventPacketReceive(org.rusherhack.client.api.events.network.EventPacket$Receive )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.impl.PingSpoof
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.PlayerInfoUtil
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.PlayerInputUtil
+----------------------------
+
+calcclass_11659(net.minecraft.class_1297 net.minecraft.class_11659 )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.PlayerInputUtil2
+----------------------------
+
+calcBool_36(net.minecraft.class_1792 )
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventPacketSend(org.rusherhack.client.api.events.network.EventPacket$Send )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.PlayerInputUtil3
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+doVoid_475()
+  Unable to fully structure code
+  Could not resolve type clashes
+calcBool_51(net.minecraft.class_1429 )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.PlayerInputUtil4
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.PlayerMessageUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.PlayerReferenceUtil
+----------------------------
+
+setLanguage_2(org.rusherhack.core.locale.Language )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.PlayerSkinUtil
+----------------------------
+
+setEventPlayerInfoPlayerSkin(org.rusherhack.client.impl.events.game.EventPlayerInfoPlayerSkin )
+  Unable to fully structure code
+lambda$getCapeTexture$1(int org.rusherhack.client.CipherUtil6 )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.PlayerUtil
+----------------------------
+
+getEntityColor(net.minecraft.class_1297 org.rusherhack.client.api.system.Colors$ColorMode )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+getRainbowColor(org.rusherhack.client.api.setting.ColorSetting int )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.PlayerUtil2
+----------------------------
+
+calcBool_88(net.minecraft.class_1297 )
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventPayload(org.rusherhack.client.impl.events.game.EventPayload )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.PlayerUtil3
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.PlayerviewHudElement
+----------------------------
+
+doclass_332_9(net.minecraft.class_332 int int int int int float float float net.minecraft.class_1309 )
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.PotioneffectsHudElement
+----------------------------
+
+tick()
+  Could not resolve type clashes
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.RIGHTBOTTOMMode
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.RenderPipelineUtil
+----------------------------
+
+<init>()
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+  Could not resolve type clashes
+isEnabled_232()
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventGuiGraphics2(org.rusherhack.client.impl.events.game.render.EventGuiGraphics2 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+
+
+org.rusherhack.client.impl.RenderableNotificationUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ResizeableWindowUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ResizeableWindowUtil2
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ResizeableWindowUtil3
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.RichPresence
+----------------------------
+
+lambda$onUpdate$2()
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.SHADERCSGOMode
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.SUCCESSMode
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Scaffold
+----------------------------
+
+calcclass_3965_5(net.minecraft.class_3965 net.minecraft.class_2338 net.minecraft.class_2680 net.minecraft.class_265 )
+  Unable to fully structure code
+  Could not resolve type clashes
+calcMap(int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+calcclass_3965_6(net.minecraft.class_2338 net.minecraft.class_2680 net.minecraft.class_265 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+setEventRender3D(org.rusherhack.client.api.events.render.EventRender3D )
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ScaledElementBaseUtil
+----------------------------
+
+render(org.rusherhack.client.api.render.RenderContext double double )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.impl.ScrollbarUtil
+----------------------------
+
+setEventRender3D(org.rusherhack.client.api.events.render.EventRender3D )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ScrollbarUtil2
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ScrollbarUtil3
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ScrollbarUtil4
+----------------------------
+
+setEventPlayerUpdate(org.rusherhack.client.api.events.player.EventPlayerUpdate )
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventBlockPosBlockState(org.rusherhack.client.impl.events.game.EventBlockPosBlockState )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ScrollbarUtil5
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Search
+----------------------------
+
+setTriConsumer(org.rusherhack.core.utils.TriConsumer<net.minecraft.class_2338, net.minecraft.class_265, java.lang.Integer> )
+  Unable to fully structure code
+calcBool_99(net.minecraft.class_2338 net.minecraft.class_2248 )
+  Could not resolve type clashes
+  Unable to fully structure code
+setBiConsumer(java.util.function.BiConsumer<net.minecraft.class_1297, java.lang.Integer> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+lambda$onEntityAdd$7(net.minecraft.class_1297 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.SelfBlock
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+  Could not resolve type clashes
+getclass_243()
+  Unable to fully structure code
+  Could not resolve type clashes
+onEnable()
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ServerboundContainerClickPacketUtil
+----------------------------
+
+setEventPacketSend_1(org.rusherhack.client.api.events.network.EventPacket$Send )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+calcBool_137(boolean )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ServerboundContainerClosePacketUtil
+----------------------------
+
+setEventPacketSend(org.rusherhack.client.api.events.network.EventPacket$Send )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ServerboundMovePlayerPacketManager
+----------------------------
+
+setEventInputTick(org.rusherhack.client.api.events.client.input.EventInputTick )
+  Unable to fully structure code
+setEventPlayerUpdate(org.rusherhack.client.api.events.player.EventPlayerUpdate )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+setEventTravel(org.rusherhack.client.api.events.player.EventTravel )
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ServerboundMovePlayerPacketUtil
+----------------------------
+
+setEvent2(org.rusherhack.client.impl.events.game.Event2 )
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventPacketSend(org.rusherhack.client.api.events.network.EventPacket$Send )
+  Unable to fully structure code
+doclass_2596(net.minecraft.class_2596<?> org.rusherhack.client.api.events.network.EventPacket$Receive )
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ServerboundMovePlayerPacketUtil2
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ServerboundMovePlayerPacketUtil3
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ServerboundMovePlayerPacketUtil4
+----------------------------
+
+setEventLivingEntity(org.rusherhack.client.impl.events.game.EventLivingEntity )
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventPlayerUpdate(org.rusherhack.client.api.events.player.EventPlayerUpdate )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ServerboundMovePlayerPacketUtil5
+----------------------------
+
+setEventPlayerUpdate(org.rusherhack.client.api.events.player.EventPlayerUpdate )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+doVoid_824()
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ServerboundPaddleBoatPacketUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ServerboundPlayerCommandPacketUtil
+----------------------------
+
+setEventPlayerUpdate(org.rusherhack.client.api.events.player.EventPlayerUpdate )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ServerboundSetCarriedItemPacketUtil
+----------------------------
+
+doVoid_684()
+  Unable to fully structure code
+setString(java.lang.String )
+  Unable to fully structure code
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.SettingUtil4
+----------------------------
+
+setEventRender2D(org.rusherhack.client.api.events.render.EventRender2D )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ShortListHudElementUtil
+----------------------------
+
+getComponents()
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ShulkerBoxBlockUtil
+----------------------------
+
+renderContent(org.rusherhack.client.api.render.RenderContext double double )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.SkinBlink
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.SourceRemover
+----------------------------
+
+getHashMap()
+  Unable to fully structure code
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.SpawnerBlockEntityUtil
+----------------------------
+
+setEventChunkLoad(org.rusherhack.client.api.events.world.EventChunk$Load )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.SpeedHudElement
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.SpeedMode
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.StringBufferUtil13
+----------------------------
+
+<init>(org.rusherhack.client.impl.PlayerSkinUtil net.minecraft.class_2960 )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+org.rusherhack.client.impl.StringCaptureUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.StringJoinerUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.StringJoinerUtil3
+----------------------------
+
+getText()
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.StringJoinerUtil4
+----------------------------
+
+getString()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.StringSettingUtil2
+----------------------------
+
+mouseClicked(double double int )
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.StringUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+doVoid_667()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+
+
+org.rusherhack.client.impl.StringUtilsUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.StringUtilsUtil3
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.SubscriberBaseUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.TestHudElement
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.TextFieldComponentUtil
+----------------------------
+
+keyTyped(int int int )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.impl.TimeHudElement
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Timer
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.TimerUtil
+----------------------------
+
+<init>(org.rusherhack.client.impl.ExtraChest org.rusherhack.client.impl.Mode28 org.rusherhack.core.setting.EnumSetting org.rusherhack.core.setting.ListSetting org.rusherhack.core.setting.ListSetting org.rusherhack.core.setting.NumberSetting )
+  Ignored method signature, as it can't be verified against descriptor
+calcBool_28(net.minecraft.class_1799 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+
+
+org.rusherhack.client.impl.TimerUtil3
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Timestamps
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.TitleScreenUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ToggleableModuleUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ToggleableModuleUtil5
+----------------------------
+
+getDouble_33()
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventMove(org.rusherhack.client.api.events.player.EventMove )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.TpsHudElement
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.UnknownCommandExceptionUtil
+----------------------------
+
+calcclass_2561(org.rusherhack.core.command.ICommandSource java.lang.String )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+calcclass_2561_1(org.rusherhack.core.command.ICommandSource java.lang.String )
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.UnsupportedFlavorExceptionUtil
+----------------------------
+
+<init>(java.awt.image.BufferedImage )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+org.rusherhack.client.impl.UserUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Vec3ResourceKeyData
+----------------------------
+
+getString()
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.Vec3Util
+----------------------------
+
+doPlayerInput(org.rusherhack.client.api.utils.objects.PlayerInput org.rusherhack.client.api.events.player.EventMove double )
+  Unable to fully structure code
+setEventPacketReceive(org.rusherhack.client.api.events.network.EventPacket$Receive )
+  Unable to fully structure code
+setEventMove(org.rusherhack.client.api.events.player.EventMove )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.VelocityMode
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.VersionUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.VersionUtil3
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.VersionUtil4
+----------------------------
+
+calcclass_5250_1(net.minecraft.class_640 net.minecraft.class_5250 )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+lambda$getTablistPlayers$1(net.minecraft.class_640 )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.impl.VersionUtil5
+----------------------------
+
+setEventRender2D(org.rusherhack.client.api.events.render.EventRender2D )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ViewModel
+----------------------------
+
+setEventHumanoidArmPoseStack(org.rusherhack.client.impl.events.game.render.EventHumanoidArmPoseStack )
+  Unable to fully structure code
+  Could not resolve type clashes
+setEventPoseStackSubmitNodeCollector(org.rusherhack.client.impl.events.game.render.EventPoseStackSubmitNodeCollector )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.WatermarkHudElement
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.WaypointUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.WaypointUtil2
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.WaypointUtil3
+----------------------------
+
+calcWaypoint_1(com.google.gson.JsonElement )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.WaypointsWindow
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.WeatherHudElement
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.WindowContentHandlerBaseUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.WindowContentHandlerBaseUtil3
+----------------------------
+
+doVoid_842()
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.WindowUtil3
+----------------------------
+
+renderElements(org.rusherhack.client.api.render.RenderContext double double )
+  Unable to fully structure code
+  Could not resolve type clashes
+renderWindowFrame(org.rusherhack.client.api.feature.window.Window double double )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+consumeMouseClick(double double int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+consumeElementMouseClick(org.rusherhack.client.api.feature.window.Window double double int )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.WindowViewHandlerBaseUtil2
+----------------------------
+
+setStringBufferUtil3(org.rusherhack.client.impl.events.game.StringBufferUtil3 )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.WindowViewHandlerBaseUtil3
+----------------------------
+
+lambda$onScreenshot$0(net.minecraft.class_1011 )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.ZmPsSrYyPoCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.bindCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.breedCommand
+----------------------------
+
+setEventUpdate(org.rusherhack.client.api.events.client.EventUpdate )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.connectCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.creditsCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.deathcoordsCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.debugdumpCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+doSetting(org.rusherhack.core.setting.Setting<?> com.google.gson.JsonObject )
+  Unable to fully structure code
+  Could not resolve type clashes
+doVoid_1022()
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.impl.disconnectCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.drawnCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.eXCJHHudElement
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.enemyCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.events.game.render.Mode
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.fPofAWindow
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.fakeplayerCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+calcMobEffectInstanceUtil_1(java.util.Optional<java.lang.String> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.impl.findstrongholdCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.friendCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.helpCommand
+----------------------------
+
+calcString_518(org.rusherhack.core.feature.IFeature )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.iCsIoCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.namemcCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.oAqICommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.peekCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.pitchCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.pluginCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.render.ByteArrayInputStreamUtil
+----------------------------
+
+calcVoidUtil(org.rusherhack.client.api.render.graphic.IGraphic )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 3 blocks at once
+
+
+org.rusherhack.client.impl.render.CameraRenderStateUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.render.CipherUtil2
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+method_73483(net.minecraft.class_4587 net.minecraft.class_1921 net.minecraft.class_11659$class_11660 )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.impl.render.ExtBufferBuilderUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.render.IllegalStateExceptionUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+doFontPathData(org.rusherhack.client.impl.render.FontPathData int )
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.render.IllegalStateExceptionUtil2
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+calcclass_8030_1(java.util.List<org.rusherhack.client.impl.render.ObjectsData2> boolean )
+  Unable to fully structure code
+doFontPathData_1(org.rusherhack.client.impl.render.FontPathData int )
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.render.IllegalStateExceptionUtil3
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.render.LinkOptionUtil
+----------------------------
+
+lambda$loadFonts$2(java.nio.file.Path )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+doVoid_305()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+
+
+org.rusherhack.client.impl.render.PipelineManager
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.impl.render.RenderTypeUtil
+----------------------------
+
+calcclass_1921_3(net.minecraft.class_1921 )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.impl.render.SubmitNodeCollectionUtil
+----------------------------
+
+doVoid_299()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+<clinit>()
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.impl.render.Vec3Util
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.render.VoidUtil2
+----------------------------
+
+method_73483(net.minecraft.class_4587 net.minecraft.class_1921 net.minecraft.class_11659$class_11660 )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.client.impl.resetCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.sendCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.shulkersSetting
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.shutdownCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.testCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.toggleCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.travelCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.yawCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.client.impl.zqmCommand
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.core.animation.Animation
+----------------------------
+
+get()
+  Unable to fully structure code
+
+
+org.rusherhack.core.animation.Easing
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.core.command.CommandManager
+----------------------------
+
+createCommandData(org.rusherhack.core.command.AbstractCommand )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [7[TRYBLOCK]], but top level block is 19[WHILELOOP]
+
+
+org.rusherhack.core.command.CommandUtils
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.core.command.argument.parser.impl.BooleanArg
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.core.command.dispatch.StringCommandDispatcher
+----------------------------
+
+dispatch(org.rusherhack.core.command.ICommandSource java.lang.String )
+  Unable to fully structure code
+execute(org.rusherhack.core.command.ICommandSource java.lang.String )
+  Unable to fully structure code
+  Could not resolve type clashes
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.core.command.processing.CommandProcessingSink$MethodProcessor
+----------------------------
+
+process(java.lang.String[] )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.core.command.processing.CommandProcessingSink
+----------------------------
+
+accept(java.lang.String )
+  Unable to fully structure code
+finish(boolean )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+
+
+org.rusherhack.core.event.EventBus
+----------------------------
+
+subscribe(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.core.event.stage.Stage
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.core.event.subscribe.MethodSubscriber
+----------------------------
+
+<init>(java.lang.Object org.rusherhack.core.event.subscribe.Subscribe java.lang.reflect.Method )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.core.event.subscribe.SubscriberBase
+----------------------------
+
+shouldInvoke(org.rusherhack.core.event.type.Event )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.rusherhack.core.locale.Language
+----------------------------
+
+equals(java.lang.Object )
+  Unable to fully structure code
+
+
+org.rusherhack.core.logging.Logger
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.core.logging.output.FileOutput
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.core.notification.NotificationType
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.core.setting.BooleanSetting
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.core.setting.ListSetting
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.core.setting.Setting
+----------------------------
+
+deserialize(com.google.gson.JsonElement )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Statement already marked as first in another block
+<clinit>()
+  Unable to fully structure code
+
+
+org.rusherhack.core.utils.ColorUtils
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+parseColor(java.lang.String )
+  Unable to fully structure code
+
+
+org.rusherhack.mixin.MixinHelper
+----------------------------
+
+onRenderEntity(net.minecraft.class_1297 net.minecraft.class_10017 double double double net.minecraft.class_4587 net.minecraft.class_11659 org.spongepowered.asm.mixin.injection.callback.CallbackInfo int )
+  Unable to fully structure code
+  Could not resolve type clashes
+onInteract(net.minecraft.class_1657 net.minecraft.class_1297 net.minecraft.class_3966 net.minecraft.class_1268 org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<net.minecraft.class_1269> int )
+  Unable to fully structure code
+<clinit>()
+  Unable to fully structure code
+onRenderEntityMain(net.minecraft.class_1297 net.minecraft.class_10017 net.minecraft.class_4587 net.minecraft.class_11659 )
+  Unable to fully structure code
+decorateName(net.minecraft.class_640 org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable<net.minecraft.class_2561> )
+  Unable to fully structure code
+onRenderBlockEntity(net.minecraft.class_2586 net.minecraft.class_11954 net.minecraft.class_4587 net.minecraft.class_11659 int )
+  Unable to fully structure code
+  Could not resolve type clashes
+onReceivePacket(net.minecraft.class_2596<?> org.spongepowered.asm.mixin.injection.callback.CallbackInfo boolean )
+  Unable to fully structure code

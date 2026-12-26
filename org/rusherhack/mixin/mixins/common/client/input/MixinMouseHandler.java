@@ -1,0 +1,44 @@
+/*
+ * Decompiled with CFR 0.152.
+ */
+package org.rusherhack.mixin.mixins.common.client.input;
+
+import net.minecraft.client.input.MouseButtonInfo;
+import net.minecraft.world.entity.player.Inventory;
+import net.minecraft.client.MouseHandler;
+import org.joml.Vector2i;
+import org.rusherhack.mixin.MixinHelper;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+import org.spongepowered.asm.mixin.injection.callback.LocalCapture;
+
+@Mixin(value={MouseHandler.class})
+public class MixinMouseHandler {
+    @Inject(method={"onButton"}, at={@At(value="INVOKE", target="Lnet/minecraft/client/KeyMapping;set(Lcom/mojang/blaze3d/platform/InputConstants$Key;Z)V", shift=At.Shift.BEFORE)}, cancellable=true)
+    private void onMousePress(long l, MouseButtonInfo class_119102, int n, CallbackInfo callbackInfo) {
+        MixinHelper.onMousePress(l, class_119102.button(), n, class_119102.modifiers(), callbackInfo, 0);
+    }
+
+    @Inject(method={"onButton"}, at={@At(value="INVOKE", target="Lnet/minecraft/client/Minecraft;getOverlay()Lnet/minecraft/client/gui/screens/Overlay;", shift=At.Shift.BEFORE)}, cancellable=true)
+    private void onMousePress2(long l, MouseButtonInfo class_119102, int n, CallbackInfo callbackInfo) {
+        MixinHelper.onMousePress(l, class_119102.button(), n, class_119102.modifiers(), callbackInfo, -1);
+    }
+
+    @Inject(method={"onScroll"}, at={@At(value="FIELD", target="Lnet/minecraft/client/Minecraft;screen:Lnet/minecraft/client/gui/screens/Screen;", ordinal=0, shift=At.Shift.BEFORE)}, cancellable=true)
+    private void onMouseScroll(long l, double d, double d2, CallbackInfo callbackInfo) {
+        MixinHelper.onMouseScroll(l, d, d2, callbackInfo);
+    }
+
+    @Inject(method={"onScroll"}, at={@At(value="INVOKE", target="Lnet/minecraft/world/entity/player/Inventory;setSelectedSlot(I)V", shift=At.Shift.BEFORE)}, cancellable=true, locals=LocalCapture.CAPTURE_FAILSOFT)
+    private void onHotbarScroll(long l, double d, double d2, CallbackInfo callbackInfo, boolean bl, double d3, double d4, double d5, Vector2i vector2i, int n, Inventory class_16612) {
+        MixinHelper.onHotbarScroll(n, callbackInfo);
+    }
+
+    @Inject(method={"onMove"}, at={@At(value="INVOKE", target="Lnet/minecraft/client/Minecraft;isWindowActive()Z", ordinal=0, shift=At.Shift.BEFORE)}, cancellable=true)
+    private void onMouseMove(long l, double d, double d2, CallbackInfo callbackInfo) {
+        MixinHelper.onMouseMove(l, d, d2, callbackInfo);
+    }
+}
+

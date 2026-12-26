@@ -2,6 +2,8 @@
 
 CFR 反编译 `org/rusherhack/**`（1,413 个类）得到的可读 Java 源码树，**1,528 个文件 / 45 MB 未压缩**，Minecraft 的 intermediary 名已换成 Mojang 官方名。
 
+源码包已解压到仓库根目录；源码位于 `org/rusherhack/`，包内说明和汇总分别位于 `README.txt` 与 `summary.txt`。
+
 - **不可直接编译**：缺少 Minecraft / Fabric 依赖与构建脚本，用途是阅读、定位逻辑、改功能、做汉化。
 - 反编译：CFR（`--comments false`）。Vineflower 也试过，能把 443 个 `Unable to fully structure code` 的类强行结构化成 `labelNNN:` 形式，但局部变量槽复用导致类型错乱，比 CFR 更误导，因此弃用。
 - 名称映射链：`intermediary → official（mappings.tiny）→ Mojang（client-mappings.txt）`。类名 **10,201** 条、成员名 **44,881** 条，且做过唯一性校验：同一个 intermediary 名只对应一个可读名，**歧义 0 条**。
