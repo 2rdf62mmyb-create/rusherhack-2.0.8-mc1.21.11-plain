@@ -1,2 +1,2 @@
-# 对应 Releases 里的 RusherHack-2.0.8-MC1.21.11-plain-CN_awa.jar
-4fd2442bf6f99271bab5f5eb51ce35757539b4deddeb441024ef55a9f06b1c7b  RusherHack-2.0.8-MC1.21.11-plain-CN_awa.jar
+- 4fd2442bf6f99271bab5f5eb51ce35757539b4deddeb441024ef55a9f06b1c7b  RusherHack-2.0.8-MC1.21.11-plain-CN_awa.jar
+- eda4102b5a362baf34409354c73e31b8a40cde4df5766bf479632e596aa38d40  RusherHack-2.0.8-sources-readable.zip
